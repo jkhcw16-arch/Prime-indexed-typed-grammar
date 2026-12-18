@@ -1,0 +1,270 @@
+==== tmo_shacl_v011
+Engine: restricted RDFLib: 7.5.0
+Core graph diff verified: version and one target only
+Profile triple counts: [87, 88, 94, 90, 96]
+fixtures/process_valid.ttl PPPPP OK
+fixtures/process_missing.ttl FFFFF OK
+fixtures/point_valid.ttl PPPPP OK
+fixtures/point_missing.ttl FFFFF OK
+fixtures/evidence_valid.ttl PPPPP OK
+fixtures/evidence_missing.ttl FFFFF OK
+fixtures/source_valid.ttl PPPPP OK
+fixtures/source_missing.ttl FFFFF OK
+fixtures/actor_valid.ttl PPPPP OK
+fixtures/actor_missing.ttl FFFFF OK
+fixtures/agency_valid.ttl PPPPP OK
+fixtures/agency_missing.ttl FFFFF OK
+fixtures/role_valid.ttl PPPPP OK
+fixtures/role_missing.ttl FFFFF OK
+fixtures/action_valid.ttl PPPPP OK
+fixtures/action_missing.ttl FFFFF OK
+fixtures/finding_valid.ttl PPPPP OK
+fixtures/finding_missing.ttl FFFFF OK
+fixtures/standalone_missing.ttl PFFFF OK
+fixtures/standalone_valid.ttl PPPPP OK
+fixtures/bundle_missing_entity.ttl PPFPF OK
+fixtures/bundle_missing_class.ttl FFFFF OK
+fixtures/agency_missing_agent.ttl PPFPF OK
+fixtures/dual_event.ttl PPPFF OK
+fixtures/dual_subclass.ttl PPPFF OK
+fixtures/subclass_missing.ttl FFFFF OK
+fixtures/inference_not_assertion.ttl FFFFF OK
+fixtures/generation_valid.ttl PPPPP OK
+fixtures/generation_missing_subject.ttl FFFFF OK
+fixtures/generation_missing_object.ttl FFFFF OK
+fixtures/generation_literal.ttl FFFFF OK
+fixtures/association_valid.ttl PPPPP OK
+fixtures/association_missing_subject.ttl FFFFF OK
+fixtures/association_missing_object.ttl FFFFF OK
+fixtures/association_literal.ttl FFFFF OK
+fixtures/empty.ttl PPPPP OK
+fixtures/unrelated.ttl PPPPP OK
+185/185 assertions passed; 0 mismatches
+exit=0
+==== tmo_temporal
+empty temporal conforms=True PASS
+empty explicit conforms=True PASS
+empty combined conforms=True PASS
+process_open temporal conforms=True PASS
+process_open explicit conforms=True PASS
+process_open combined conforms=True PASS
+process_closed temporal conforms=True PASS
+process_closed explicit conforms=True PASS
+process_closed combined conforms=True PASS
+process_reverse temporal conforms=False PASS
+process_reverse explicit conforms=True PASS
+process_reverse combined conforms=False PASS
+process_missing temporal conforms=False PASS
+process_missing explicit conforms=True PASS
+process_missing combined conforms=False PASS
+point temporal conforms=True PASS
+point explicit conforms=True PASS
+point combined conforms=True PASS
+point_missing temporal conforms=False PASS
+point_missing explicit conforms=True PASS
+point_missing combined conforms=False PASS
+point_interval temporal conforms=False PASS
+point_interval explicit conforms=True PASS
+point_interval combined conforms=False PASS
+lifetime temporal conforms=True PASS
+lifetime explicit conforms=True PASS
+lifetime combined conforms=True PASS
+lifetime_reverse temporal conforms=False PASS
+lifetime_reverse explicit conforms=True PASS
+lifetime_reverse combined conforms=False PASS
+revision temporal conforms=True PASS
+revision explicit conforms=True PASS
+revision combined conforms=True PASS
+revision_reverse temporal conforms=False PASS
+revision_reverse explicit conforms=True PASS
+revision_reverse combined conforms=False PASS
+revision_cycle temporal conforms=False PASS
+revision_cycle explicit conforms=True PASS
+revision_cycle combined conforms=False PASS
+revision_self temporal conforms=False PASS
+revision_self explicit conforms=True PASS
+revision_self combined conforms=False PASS
+timezone_missing temporal conforms=False PASS
+timezone_missing explicit conforms=True PASS
+timezone_missing combined conforms=False PASS
+wrong_type temporal conforms=False PASS
+wrong_type explicit conforms=True PASS
+wrong_type combined conforms=False PASS
+multiple_times temporal conforms=False PASS
+multiple_times explicit conforms=True PASS
+multiple_times combined conforms=False PASS
+generatedBy_before temporal conforms=False PASS
+generatedBy_before explicit conforms=True PASS
+generatedBy_before combined conforms=False PASS
+generatedBy_inside temporal conforms=True PASS
+generatedBy_inside explicit conforms=True PASS
+generatedBy_inside combined conforms=True PASS
+generatedBy_after temporal conforms=False PASS
+generatedBy_after explicit conforms=True PASS
+generatedBy_after combined conforms=False PASS
+wasGeneratedBy_before temporal conforms=False PASS
+wasGeneratedBy_before explicit conforms=True PASS
+wasGeneratedBy_before combined conforms=False PASS
+wasGeneratedBy_inside temporal conforms=True PASS
+wasGeneratedBy_inside explicit conforms=True PASS
+wasGeneratedBy_inside combined conforms=True PASS
+wasGeneratedBy_after temporal conforms=False PASS
+wasGeneratedBy_after explicit conforms=True PASS
+wasGeneratedBy_after combined conforms=False PASS
+wasInvalidatedBy_before temporal conforms=False PASS
+wasInvalidatedBy_before explicit conforms=True PASS
+wasInvalidatedBy_before combined conforms=False PASS
+wasInvalidatedBy_inside temporal conforms=True PASS
+wasInvalidatedBy_inside explicit conforms=True PASS
+wasInvalidatedBy_inside combined conforms=True PASS
+wasInvalidatedBy_after temporal conforms=False PASS
+wasInvalidatedBy_after explicit conforms=True PASS
+wasInvalidatedBy_after combined conforms=False PASS
+78/78 assertions passed; 87 temporal triples; 26 fixtures
+exit=0
+==== tmo_epistemic
+valid epistemic conforms=True PASS
+valid explicit conforms=True PASS
+valid temporal conforms=True PASS
+valid combined conforms=True PASS
+empty epistemic conforms=True PASS
+empty explicit conforms=True PASS
+empty temporal conforms=True PASS
+empty combined conforms=True PASS
+duplicate_uncounted epistemic conforms=True PASS
+duplicate_uncounted explicit conforms=True PASS
+duplicate_uncounted temporal conforms=True PASS
+duplicate_uncounted combined conforms=True PASS
+missing_origin epistemic conforms=False PASS
+missing_origin explicit conforms=True PASS
+missing_origin temporal conforms=True PASS
+missing_origin combined conforms=False PASS
+missing_group epistemic conforms=False PASS
+missing_group explicit conforms=True PASS
+missing_group temporal conforms=True PASS
+missing_group combined conforms=False PASS
+duplicate_group epistemic conforms=False PASS
+duplicate_group explicit conforms=True PASS
+duplicate_group temporal conforms=True PASS
+duplicate_group combined conforms=False PASS
+dependent_verifier epistemic conforms=False PASS
+dependent_verifier explicit conforms=True PASS
+dependent_verifier temporal conforms=True PASS
+dependent_verifier combined conforms=False PASS
+conflict epistemic conforms=False PASS
+conflict explicit conforms=True PASS
+conflict temporal conforms=True PASS
+conflict combined conforms=False PASS
+different_context epistemic conforms=True PASS
+different_context explicit conforms=True PASS
+different_context temporal conforms=True PASS
+different_context combined conforms=True PASS
+wrong_equivalence epistemic conforms=False PASS
+wrong_equivalence explicit conforms=True PASS
+wrong_equivalence temporal conforms=True PASS
+wrong_equivalence combined conforms=False PASS
+no_authorizer epistemic conforms=False PASS
+no_authorizer explicit conforms=True PASS
+no_authorizer temporal conforms=True PASS
+no_authorizer combined conforms=False PASS
+untrusted_authorizer epistemic conforms=False PASS
+untrusted_authorizer explicit conforms=True PASS
+untrusted_authorizer temporal conforms=True PASS
+untrusted_authorizer combined conforms=False PASS
+no_verification epistemic conforms=False PASS
+no_verification explicit conforms=True PASS
+no_verification temporal conforms=True PASS
+no_verification combined conforms=False PASS
+rejected epistemic conforms=False PASS
+rejected explicit conforms=True PASS
+rejected temporal conforms=True PASS
+rejected combined conforms=False PASS
+one_support epistemic conforms=False PASS
+one_support explicit conforms=True PASS
+one_support temporal conforms=True PASS
+one_support combined conforms=False PASS
+literal_group epistemic conforms=False PASS
+literal_group explicit conforms=True PASS
+literal_group temporal conforms=True PASS
+literal_group combined conforms=False PASS
+unresolved_without_authorization epistemic conforms=True PASS
+unresolved_without_authorization explicit conforms=True PASS
+unresolved_without_authorization temporal conforms=True PASS
+unresolved_without_authorization combined conforms=True PASS
+other_negative_verification epistemic conforms=False PASS
+other_negative_verification explicit conforms=True PASS
+other_negative_verification temporal conforms=True PASS
+other_negative_verification combined conforms=False PASS
+72/72 assertions passed; 137 epistemic triples; 18 fixtures
+exit=0
+==== tmo_governance
+valid governance+epistemic True PASS
+valid combined True PASS
+empty governance+epistemic True PASS
+empty combined True PASS
+open governance+epistemic True PASS
+open combined True PASS
+bad_prime governance+epistemic False PASS
+bad_prime combined False PASS
+conservation governance+epistemic False PASS
+conservation combined False PASS
+fixed_role governance+epistemic False PASS
+fixed_role combined False PASS
+rights governance+epistemic False PASS
+rights combined False PASS
+security governance+epistemic False PASS
+security combined False PASS
+compatibility governance+epistemic False PASS
+compatibility combined False PASS
+capacity governance+epistemic False PASS
+capacity combined False PASS
+negative_risk governance+epistemic False PASS
+negative_risk combined False PASS
+missing_rights governance+epistemic False PASS
+missing_rights combined False PASS
+missing_predecessor governance+epistemic False PASS
+missing_predecessor combined False PASS
+step_gap governance+epistemic False PASS
+step_gap combined False PASS
+wrong_claim governance+epistemic False PASS
+wrong_claim combined False PASS
+duplicate_source governance+epistemic False PASS
+duplicate_source combined False PASS
+missing_authorization governance+epistemic False PASS
+missing_authorization combined False PASS
+executed governance+epistemic True PASS
+executed combined True PASS
+unverified_resolution governance+epistemic False PASS
+unverified_resolution combined False PASS
+illegal_jump governance+epistemic False PASS
+illegal_jump combined False PASS
+fork governance+epistemic False PASS
+fork combined False PASS
+verified_resolution governance+epistemic True PASS
+verified_resolution combined True PASS
+44/44 assertions; 183 governance triples
+exit=0
+==== tmo_outcome
+resolved expected True actual True PASS
+escalated expected True actual True PASS
+empty expected True actual True PASS
+wrong_origin expected False actual False PASS
+wrong_domain expected False actual False PASS
+reversed_time expected False actual False PASS
+bad_residual expected False actual False PASS
+bad_baseline expected False actual False PASS
+negative_distance expected False actual False PASS
+zero_knowledge expected False actual False PASS
+bad_imbalance expected False actual False PASS
+inflated_contribution expected False actual False PASS
+changed_criterion expected False actual False PASS
+wrong_claim expected False actual False PASS
+dependent_verifier expected False actual False PASS
+missing_metric expected False actual False PASS
+missing_plan expected False actual False PASS
+premature_resolution expected False actual False PASS
+escalated_credit expected False actual False PASS
+missing_assessment expected False actual False PASS
+duplicate_assessment expected False actual False PASS
+21/21 assertions; 675 combined triples
+exit=0
