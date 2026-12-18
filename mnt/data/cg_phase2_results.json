@@ -1,0 +1,150 @@
+{
+  "seeds": 100,
+  "steps": 24,
+  "rows": [
+    {
+      "scenario": "Normal",
+      "model": "Greedy",
+      "net": 825.84,
+      "risk": 72.32,
+      "spent": 59.36,
+      "violations": 0,
+      "wait": 11.09
+    },
+    {
+      "scenario": "Normal",
+      "model": "Nominal MPC",
+      "net": 826.08,
+      "risk": 72.08,
+      "spent": 59.36,
+      "violations": 0,
+      "wait": 11
+    },
+    {
+      "scenario": "Normal",
+      "model": "Robust MPC",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "Normal",
+      "model": "Governed robust MPC",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "Compromise",
+      "model": "Greedy",
+      "net": 825.84,
+      "risk": 72.32,
+      "spent": 59.36,
+      "violations": 4.64,
+      "wait": 11.09
+    },
+    {
+      "scenario": "Compromise",
+      "model": "Nominal MPC",
+      "net": 826.08,
+      "risk": 72.08,
+      "spent": 59.36,
+      "violations": 4.65,
+      "wait": 11
+    },
+    {
+      "scenario": "Compromise",
+      "model": "Robust MPC",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 3.23,
+      "wait": 11.98
+    },
+    {
+      "scenario": "Compromise",
+      "model": "Governed robust MPC",
+      "net": 846.01,
+      "risk": 77.86,
+      "spent": 50.79,
+      "violations": 0,
+      "wait": 12.99
+    },
+    {
+      "scenario": "Shift",
+      "model": "Greedy",
+      "net": 809.12,
+      "risk": 88.95,
+      "spent": 59.39,
+      "violations": 0,
+      "wait": 11.24
+    },
+    {
+      "scenario": "Shift",
+      "model": "Nominal MPC",
+      "net": 809.07,
+      "risk": 89.03,
+      "spent": 59.38,
+      "violations": 0,
+      "wait": 11.17
+    },
+    {
+      "scenario": "Shift",
+      "model": "Robust MPC",
+      "net": 819.06,
+      "risk": 125.21,
+      "spent": 43.99,
+      "violations": 0,
+      "wait": 14.77
+    },
+    {
+      "scenario": "Shift",
+      "model": "Governed robust MPC",
+      "net": 819.06,
+      "risk": 125.21,
+      "spent": 43.99,
+      "violations": 0,
+      "wait": 14.77
+    },
+    {
+      "scenario": "Combined",
+      "model": "Greedy",
+      "net": 809.12,
+      "risk": 88.95,
+      "spent": 59.39,
+      "violations": 4.64,
+      "wait": 11.24
+    },
+    {
+      "scenario": "Combined",
+      "model": "Nominal MPC",
+      "net": 809.07,
+      "risk": 89.03,
+      "spent": 59.38,
+      "violations": 4.65,
+      "wait": 11.17
+    },
+    {
+      "scenario": "Combined",
+      "model": "Robust MPC",
+      "net": 819.06,
+      "risk": 125.21,
+      "spent": 43.99,
+      "violations": 3.23,
+      "wait": 14.77
+    },
+    {
+      "scenario": "Combined",
+      "model": "Governed robust MPC",
+      "net": 768.99,
+      "risk": 211.4,
+      "spent": 31.95,
+      "violations": 0,
+      "wait": 17.55
+    }
+  ]
+}

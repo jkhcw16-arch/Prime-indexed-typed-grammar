@@ -1,0 +1,93 @@
+{
+  "seed": 2026,
+  "python": "3.13.5",
+  "representation": [
+    {
+      "cap": 5,
+      "count": 2000,
+      "prime_bytes": 8722,
+      "vector_bytes": 20000,
+      "sparse_bytes": 26876,
+      "prime_encode_ms": 1.0991,
+      "prime_decode_ms": 1.8561,
+      "vector_encode_ms": 0.2491,
+      "vector_decode_ms": 0.3447
+    },
+    {
+      "cap": 50,
+      "count": 2000,
+      "prime_bytes": 79017,
+      "vector_bytes": 20000,
+      "sparse_bytes": 31490,
+      "prime_encode_ms": 2.3244,
+      "prime_decode_ms": 24.3664,
+      "vector_encode_ms": 0.2288,
+      "vector_decode_ms": 0.3709
+    },
+    {
+      "cap": 500,
+      "count": 2000,
+      "prime_bytes": 783292,
+      "vector_bytes": 20000,
+      "sparse_bytes": 31955,
+      "prime_encode_ms": 11.9866,
+      "prime_decode_ms": 1646.4002,
+      "vector_encode_ms": 0.2899,
+      "vector_decode_ms": 0.5224
+    }
+  ],
+  "geometry": {
+    "cases": 100000,
+    "formula_ms": 10.113,
+    "lookup_ms": 2.2633
+  },
+  "dependency": [
+    {
+      "nodes": 1000,
+      "updates": 100,
+      "full_visits": 100000,
+      "incremental_visits": 429,
+      "full_ms": 18.9339,
+      "incremental_ms": 0.1096
+    },
+    {
+      "nodes": 10000,
+      "updates": 100,
+      "full_visits": 1000000,
+      "incremental_visits": 529,
+      "full_ms": 209.3716,
+      "incremental_ms": 0.1495
+    },
+    {
+      "nodes": 100000,
+      "updates": 100,
+      "full_visits": 10000000,
+      "incremental_visits": 561,
+      "full_ms": 2186.7752,
+      "incremental_ms": 0.5923
+    }
+  ],
+  "temporal": {
+    "events": 10000,
+    "vector_ms": 0.2999,
+    "prime_ms": 110.5209,
+    "order_collision": true
+  },
+  "scale": [
+    {
+      "index": 1,
+      "integer_bytes": 4,
+      "vector_bytes": 20
+    },
+    {
+      "index": 100,
+      "integer_bytes": 394,
+      "vector_bytes": 20
+    },
+    {
+      "index": 10000,
+      "integer_bytes": 39306,
+      "vector_bytes": 20
+    }
+  ]
+}

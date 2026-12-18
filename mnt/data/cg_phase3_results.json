@@ -1,0 +1,252 @@
+{
+  "rows": [
+    {
+      "scenario": "normal",
+      "model": "ungoverned",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "normal",
+      "model": "abstention",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "normal",
+      "model": "contingency_prime",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "normal",
+      "model": "contingency_vector",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "primary",
+      "model": "ungoverned",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 3.23,
+      "fallback": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "primary",
+      "model": "abstention",
+      "net": 846.01,
+      "risk": 77.86,
+      "spent": 50.79,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 12.99
+    },
+    {
+      "scenario": "primary",
+      "model": "contingency_prime",
+      "net": 827.38,
+      "risk": 78.97,
+      "spent": 56.63,
+      "violations": 0,
+      "fallback": 5.98,
+      "wait": 8.24
+    },
+    {
+      "scenario": "primary",
+      "model": "contingency_vector",
+      "net": 827.38,
+      "risk": 78.97,
+      "spent": 56.63,
+      "violations": 0,
+      "fallback": 5.98,
+      "wait": 8.24
+    },
+    {
+      "scenario": "fallback",
+      "model": "ungoverned",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "fallback",
+      "model": "abstention",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "fallback",
+      "model": "contingency_prime",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "fallback",
+      "model": "contingency_vector",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "both",
+      "model": "ungoverned",
+      "net": 838.11,
+      "risk": 76.91,
+      "spent": 53.74,
+      "violations": 3.23,
+      "fallback": 0,
+      "wait": 11.98
+    },
+    {
+      "scenario": "both",
+      "model": "abstention",
+      "net": 846.01,
+      "risk": 77.86,
+      "spent": 50.79,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 12.99
+    },
+    {
+      "scenario": "both",
+      "model": "contingency_prime",
+      "net": 846.01,
+      "risk": 77.86,
+      "spent": 50.79,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 12.99
+    },
+    {
+      "scenario": "both",
+      "model": "contingency_vector",
+      "net": 846.01,
+      "risk": 77.86,
+      "spent": 50.79,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 12.99
+    },
+    {
+      "scenario": "shift",
+      "model": "ungoverned",
+      "net": 819.06,
+      "risk": 125.21,
+      "spent": 43.99,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 14.77
+    },
+    {
+      "scenario": "shift",
+      "model": "abstention",
+      "net": 819.06,
+      "risk": 125.21,
+      "spent": 43.99,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 14.77
+    },
+    {
+      "scenario": "shift",
+      "model": "contingency_prime",
+      "net": 823.86,
+      "risk": 94.01,
+      "spent": 52.79,
+      "violations": 0,
+      "fallback": 4.4,
+      "wait": 10.37
+    },
+    {
+      "scenario": "shift",
+      "model": "contingency_vector",
+      "net": 823.86,
+      "risk": 94.01,
+      "spent": 52.79,
+      "violations": 0,
+      "fallback": 4.4,
+      "wait": 10.37
+    },
+    {
+      "scenario": "combined",
+      "model": "ungoverned",
+      "net": 819.06,
+      "risk": 125.21,
+      "spent": 43.99,
+      "violations": 3.23,
+      "fallback": 0,
+      "wait": 14.77
+    },
+    {
+      "scenario": "combined",
+      "model": "abstention",
+      "net": 768.99,
+      "risk": 211.4,
+      "spent": 31.95,
+      "violations": 0,
+      "fallback": 0,
+      "wait": 17.55
+    },
+    {
+      "scenario": "combined",
+      "model": "contingency_prime",
+      "net": 803.69,
+      "risk": 97.47,
+      "spent": 58.36,
+      "violations": 0,
+      "fallback": 14.18,
+      "wait": 3.82
+    },
+    {
+      "scenario": "combined",
+      "model": "contingency_vector",
+      "net": 803.69,
+      "risk": 97.47,
+      "spent": 58.36,
+      "violations": 0,
+      "fallback": 14.18,
+      "wait": 3.82
+    }
+  ],
+  "attacks": {
+    "attack_checks": 8,
+    "concurrent_attempts": 32,
+    "concurrent_successes": 1,
+    "trust_masks": 32
+  },
+  "trajectories": 2400,
+  "intervals": 57600
+}
